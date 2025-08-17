@@ -1,0 +1,6 @@
+agno
+openai
+load-dotenv
+streamlit
+PyPDF2
+requests
